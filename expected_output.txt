@@ -1,0 +1,76 @@
+Table 3: baseline and comparative statics
+  baseline                           Ku=0.129 Kh=5.88 n=2 lam=0.820 a=0.760 tau=0.097 j=0.0735 J=0.0735
+  c = 0.20                           Ku=0.102 Kh=6.12 n=2 lam=0.824 a=0.808 tau=0.095 j=0.0764 J=0.0764
+  C/psi = 0.6                        Ku=0.148 Kh=4.38 n=2 lam=0.782 a=0.749 tau=0.073 j=0.0547 J=0.0547
+  delta halved                       Ku=0.115 Kh=9.08 n=2 lam=0.862 a=0.772 tau=0.074 j=0.0568 J=0.0568
+  eta doubled                        Ku=0.115 Kh=9.08 n=2 lam=0.862 a=0.772 tau=0.074 j=0.0568 J=0.0568
+peak: Kp=1.689 Pp=1.558 jp=0.1041  j_inf=0.0075  delta*=0.1280  reversal if delta<0.0616
+transition: peak at t=35, fall from peak 0.294
+same count: K=0.589 a=0.492 tau=0.149 1/K=1.70 sigma=0.481 | K=5.88 sigma=0.384
+random draws: two stocks 0.841, ratio of use median 1.59 max 3.62
+400 courts that differ in ...
+  c      corr(a,j) = 1.00  n=400
+  delta  corr(a,j) = -0.98  n=400
+  C/psi  corr(a,j) = 0.97  n=400
+  all    corr(a,j) = 0.28  n=400
+Table 5: the Rule 702 amendment
+  no reasons, before                 Ku=0.181 Kh=5.60 n=2 lam=0.725 a=0.667 tau=0.131 j=0.0700 J=0.0700
+  no reasons, after                  Ku=0.250 Kh=4.31 n=2 lam=0.727 a=0.589 tau=0.131 j=0.0539 J=0.0539
+  r=0.10, before                     Ku=0.167 Kh=6.80 n=2 lam=0.742 a=0.674 tau=0.126 j=0.0682 J=0.1355
+  r=0.15, after                      Ku=0.222 Kh=5.90 n=2 lam=0.762 a=0.606 tau=0.120 j=0.0510 J=0.1419
+gatekeeping from q=1, q x 1.5, cost elasticity:
+   0.1 [0.152 7.515] -> [0.15  8.051]
+   0.3 [0.152 7.515] -> [0.166 7.691]
+   0.6 [0.152 7.515] -> [0.196 7.101]
+Tribunal abolition
+  beta = 1.0                         Ku=0.129 Kh=5.88 n=2 lam=0.820 a=0.760 tau=0.097 j=0.0735 J=0.0735
+  beta = 0.8                         Ku=0.196 Kh=3.85 n=2 lam=0.764 a=0.682 tau=0.071 j=0.0482 J=0.0482
+  beta = 0.6                         Ku=0.428 Kh=1.73 n=2 lam=0.614 a=0.498 tau=0.043 j=0.0216 J=0.0216
+  beta = 0.5                         no positive steady state
+  omega* for K_A = Kh, 1, 0.5: [0.022, 0.129, 0.258]
+  omega=0.01: use at start 0.000, 95% recovery at None, end 0.000
+  omega=0.05: use at start 0.266, 95% recovery at 33.35, end 0.760
+  omega=0.1: use at start 0.492, 95% recovery at 27.0, end 0.760
+Leaving K = 0
+  c = 0, no reasons: steady states [0.022 6.986] flow/loss at K=.01: 0.0018
+  subsidy share needed at Ku/2: 0.515
+  c = 0 with reasons: smallest r with zeta = .25: 0.00068
+  c = 0, r = 0.01: passes Ku at t=17.9
+  c = 0, r = 0.1: passes Ku at t=3.4
+  b* = 0.00105 (1.4% of the mature flow); with c = .15: 0.00064
+  supply 2 b*: periods to threshold 92
+  supply 5 b*: periods to threshold 28
+Baseline disagreement s0 at c = 0.25 (Table 4)
+  s0=0.0 Ku=0.129 Kh=5.88 Kp=1.69 fall 0.294 use at first stock 0.492 at Kh 0.760
+  s0=0.1 Ku=0.126 Kh=6.18 Kp=1.73 fall 0.281 use at first stock 0.498 at Kh 0.762
+  s0=0.2 Ku=0.118 Kh=7.09 Kp=1.85 fall 0.243 use at first stock 0.518 at Kh 0.766
+  s0=0.3 Ku=0.111 Kh=8.57 Kp=2.08 fall 0.184 use at first stock 0.554 at Kh 0.771
+  s0=0.5 Ku=0.102 Kh=12.42 Kp=3.01 fall 0.067 use at first stock 0.649 at Kh 0.777
+Starting from zero with c = 0
+  critical s0 = 0.115, share tried at zero stock 6.9e-06
+  s0=0.10 Ku=0.126 periods to Ku with r = 0, 0.01, 0.1: [ inf 12.9  2.9]
+  s0=0.15 Ku=0.122 periods to Ku with r = 0, 0.01, 0.1: [15.9  7.4  2.4]
+  s0=0.20 Ku=0.118 periods to Ku with r = 0, 0.01, 0.1: [3.9 3.4 1.8]
+  s0=0.30 Ku=0.111 periods to Ku with r = 0, 0.01, 0.1: [1.3 1.3 1. ]
+Share of random courts with Kh > Kp
+  0.408
+Paths with falling and rising counts
+  start K=0.12: a 0.019 -> 0.000, j 0.00100 -> 0.00000
+  start K=12.00: a 0.777 -> 0.765, j 0.04688 -> 0.06729
+Court that infers from filing: smallest gain over |theta| <= 5 (cost 0.25)
+  K=0.0001  smallest gain 0.798  judgments tau 0.0000
+  K=0.01    smallest gain 0.795  judgments tau 0.0000
+  K=0.13    smallest gain 0.763  judgments tau 0.0581
+  K=0.5     smallest gain 0.683  judgments tau 0.1434
+  K=1       smallest gain 0.609  judgments tau 0.1586
+  K=1.69    smallest gain 0.540  judgments tau 0.1528
+  K=5.88    smallest gain 0.376  judgments tau 0.0967
+  K=10      smallest gain 0.321  judgments tau 0.0688
+  K=15      smallest gain 0.289  judgments tau 0.0511
+  K=20      smallest gain 0.270  judgments tau 0.0410
+Planner
+  w = 0.25 steady [0.043 2.745] planner [0.509 0.254 0.271] parties [0.019 0.608 0.76 ]
+  w = 1.0 steady [0.022 4.943] planner [1.    0.741 0.582] parties [0.019 0.608 0.76 ]
+  w = 2.0 steady [0.022 5.567] planner [1.    1.    0.704] parties [0.019 0.608 0.76 ]
+Uniqueness: 4,000 random courts, times the elasticity of g crosses 1
+   {1: 3933, 0: 67}
